@@ -3,7 +3,7 @@
 **AI/ML Engineer | Multimodal Deep Learning & NLP | 4× IEEE Published Researcher**  
 B.Sc. in IoT & Robotics Engineering — *University of Frontier Technology, Bangladesh*
 
-I build end-to-end AI/ML, Computer Vision, and NLP pipelines—from data preprocessing and PyTorch/TensorFlow model training to FastAPI deployment. Currently seeking a full-time AI/ML Engineering Internship in Dhaka (and preparing for an MSc in AI, Sept 2027).
+I build end-to-end AI/ML, Computer Vision, and NLP pipelines—from data preprocessing and PyTorch/TensorFlow model training to FastAPI deployment. Currently seeking a full-time AI/ML Engineering Internship in Dhaka.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sjawadnaveed)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saadman43)
